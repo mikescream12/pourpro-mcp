@@ -1,0 +1,10 @@
+{
+  "name": "pourpro-concrete-calculator",
+  "description": "Free, read-only concrete calculator tools: slab and footing volume, cubic yards, and 40/60/80 lb bag counts. By PourPro (Rawbales).",
+  "version": "1.0.0",
+  "author": { "name": "Rawbales", "email": "mike@rawbales.com", "url": "https://getpourpro.com" },
+  "homepage": "https://getpourpro.com/mcp",
+  "license": "MIT",
+  "keywords": ["concrete", "calculator", "construction", "estimating", "mcp"],
+  "logo": "assets/logo.png"
+}
